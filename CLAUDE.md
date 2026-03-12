@@ -8,10 +8,10 @@ Four specialized agents, each using a different model via OpenRouter:
 
 | Agent | Model | Role |
 |-------|-------|------|
-| Orchestrator | `anthropic/claude-opus-4-6` | Routes user input, coordinates other agents |
+| Orchestrator | `meta-llama/llama-3.2-3b-instruct:free` | Routes user input, coordinates other agents |
 | Monitor | `meta-llama/llama-3.1-8b-instruct` | Profiles tables, flags data quality issues |
-| Analyst | `anthropic/claude-sonnet-4-6` | Answers NL questions by writing + running SQL |
-| Reporter | `google/gemini-flash-1.5` | Formats findings into readable output |
+| Analyst | `stepfun/step-3.5-flash:free` | Answers NL questions by writing + running SQL |
+| Reporter | `z-ai/glm-4.5-air:free` | Formats findings into readable output |
 
 Flow: `main.py` → `orchestrator` → `monitor` and/or `analyst` → `reporter`
 

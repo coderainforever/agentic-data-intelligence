@@ -30,10 +30,10 @@ Each agent runs a different model via [OpenRouter](https://openrouter.ai), so yo
 
 | Agent | Model | Role |
 |-------|-------|------|
-| Orchestrator | `anthropic/claude-opus-4-6` | Routes requests, coordinates agents |
+| Orchestrator | `meta-llama/llama-3.2-3b-instruct:free` | Routes requests, coordinates agents |
 | Monitor | `meta-llama/llama-3.1-8b-instruct` | Profiles tables, flags data quality issues |
-| Analyst | `anthropic/claude-sonnet-4-6` | Answers questions via iterative SQL |
-| Reporter | `google/gemini-flash-1.5` | Formats findings into clean output |
+| Analyst | `stepfun/step-3.5-flash:free` | Answers questions via iterative SQL |
+| Reporter | `z-ai/glm-4.5-air:free` | Formats findings into clean output |
 
 ## Setup
 
